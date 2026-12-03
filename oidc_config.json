@@ -1,0 +1,6 @@
+{
+  "issuer": "https://sampledomain/oidc/endpoint/default/.well-known/openid-configuration",
+  "clientId": "<CLIENTID_VALUE>",
+  "clientSecret": "<CLIENTSECRET_VALUE>",
+  "redirectURI": "https://gateway-ibm-pacc-sampledomain/login"
+}

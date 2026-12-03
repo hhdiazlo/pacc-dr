@@ -1,0 +1,35 @@
+apiVersion: pa.pa.ibm.com/v1
+kind: PlanningAnalytics
+metadata:
+  name: planninganalytics-1
+  namespace: ibm-pacc-operators
+spec:
+  license:
+    accept: true
+  paw:
+    namespace: ibm-pacc-paw
+    storage_class: nfs-client-retain
+  proxy:
+    enable_http_proxy: false
+    http_proxy: ''
+    https_proxy: ''
+    no_proxy: ''
+  istio:
+    enable: false
+    namespace: istio-system
+  pass:
+    namespace: ibm-pacc-pass
+  pae:
+    namespace: ibm-pacc-tm1
+    storage_class: nfs-client-retain
+  ingress:
+    host: gateway-ibm-pacc-paw.sampledomain
+    timeout: 60m
+    type: route
+  authentication:
+    oidc_secret: oidc-config-custom
+  use_explicit_userids: false
+  registry:
+    host: cp.icr.io
+    namespace: cp/pa
+    secret: ibm-entitlements-key
