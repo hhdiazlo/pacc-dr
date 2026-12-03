@@ -44,5 +44,8 @@ Thanks to my colleagues who were directly involved in this efort:
 * [Jimmy Williams](james.williams@ibm.com)
 * [Michael Schapira](michael.schapira@us.ibm.com)
 * [Nicolas Joly](njoly@us.ibm.com)
+* [Patrick Leddy](Patrick.Leddy@ibm.com)
 
+Author:
+[Hector Diaz](hhdiazlo@us.ibm.com)
 
